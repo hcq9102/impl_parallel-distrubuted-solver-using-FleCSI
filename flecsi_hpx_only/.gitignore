@@ -1,0 +1,6 @@
+build/
+install/
+__pycache__/
+reference/poisson_serial_reference
+results/reference_run/
+results/flecsi_run_*/

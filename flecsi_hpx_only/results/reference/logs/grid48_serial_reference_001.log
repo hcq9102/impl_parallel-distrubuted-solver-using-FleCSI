@@ -1,0 +1,5 @@
+COMMAND: ["/workspace/scratch/678a6bb455f9/flecsi_hpx_only/reference/poisson_serial_reference", "--nx", "48", "--ny", "48", "--tolerance", "1e-08"]
+STDOUT:
+BENCHMARK_RESULT {"reference_mode":"serial","solver_seconds":0.015679367,"iterations":8960,"relative_residual":9.924904245571108e-09,"max_abs_error":9.914703280600179e-09}
+
+STDERR:

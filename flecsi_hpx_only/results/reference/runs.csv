@@ -1,0 +1,7 @@
+data_origin,configuration,backend,case,localities,threads,repetition,exit_code,status,wall_seconds,solver_seconds,iterations,relative_residual,max_abs_error,log_file
+MEASURED_SERIAL_REFERENCE,serial_reference,serial_reference,grid32,1,1,1,0,PASS,0.005770748000031745,0.002840517,4060,9.949509227168255e-09,9.926979571694972e-09,logs/grid32_serial_reference_001.log
+MEASURED_SERIAL_REFERENCE,serial_reference,serial_reference,grid32,1,1,2,0,PASS,0.005443717999696673,0.003063251,4060,9.949509227168255e-09,9.926979571694972e-09,logs/grid32_serial_reference_002.log
+MEASURED_SERIAL_REFERENCE,serial_reference,serial_reference,grid32,1,1,3,0,PASS,0.0049317709999741055,0.002904102,4060,9.949509227168255e-09,9.926979571694972e-09,logs/grid32_serial_reference_003.log
+MEASURED_SERIAL_REFERENCE,serial_reference,serial_reference,grid48,1,1,1,0,PASS,0.01869089100000565,0.015679367,8960,9.924904245571108e-09,9.914703280600179e-09,logs/grid48_serial_reference_001.log
+MEASURED_SERIAL_REFERENCE,serial_reference,serial_reference,grid48,1,1,2,0,PASS,0.020065821000116557,0.016930573,8960,9.924904245571108e-09,9.914703280600179e-09,logs/grid48_serial_reference_002.log
+MEASURED_SERIAL_REFERENCE,serial_reference,serial_reference,grid48,1,1,3,0,PASS,0.019423479000124644,0.01623507,8960,9.924904245571108e-09,9.914703280600179e-09,logs/grid48_serial_reference_003.log

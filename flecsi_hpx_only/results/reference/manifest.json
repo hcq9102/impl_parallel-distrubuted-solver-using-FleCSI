@@ -1,0 +1,11 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "cpu_count": 9,
+  "data_origin": "MEASURED_SERIAL_REFERENCE",
+  "metadata": {
+    "solver": "independent 2-D discrete manufactured-solution Jacobi reference",
+    "timing": "completed synchronous solve, seconds"
+  },
+  "run_started_utc": "2026-12-17T22:12:14Z"
+}

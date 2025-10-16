@@ -1,0 +1,3 @@
+data_origin,case,configuration,backend,localities,threads,runs,passed,failed,median_seconds,mean_seconds,stdev_seconds,max_residual,max_abs_error
+MEASURED_SERIAL_REFERENCE,grid32,serial_reference,serial_reference,1,1,3,3,0,0.002904102,0.0029359566666666667,0.00011473294439843046,9.949509227168255e-09,9.926979571694972e-09
+MEASURED_SERIAL_REFERENCE,grid48,serial_reference,serial_reference,1,1,3,3,0,0.01623507,0.01628167,0.000626903328758909,9.924904245571108e-09,9.914703280600179e-09

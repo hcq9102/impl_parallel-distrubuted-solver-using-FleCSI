@@ -1,0 +1,80 @@
+{
+  "data_origin": "MEASURED_FLECSI",
+  "metadata": {
+    "flecsi_commit": "REPLACE_WITH_VERIFIED_COMMIT",
+    "hpx_commit": "REPLACE_WITH_VERIFIED_COMMIT",
+    "poisson_commit": "REPLACE_WITH_VERIFIED_COMMIT",
+    "timing": "solver elapsed seconds, max participating rank, completed work",
+    "case_parameters": "replace with actual solver flags, boundary/forcing and norm definition",
+    "launcher": "Set HPX_LAUNCHER to the site-supported launcher accepting -n; adapt command tokens if needed."
+  },
+  "repetitions": 5,
+  "timeout_seconds": 1800,
+  "cases": [
+    {
+      "name": "poisson_small",
+      "params": {
+        "nx": 64,
+        "ny": 64,
+        "tol": 1e-08
+      },
+      "args": [],
+      "max_relative_residual": 1e-08,
+      "max_abs_error": 1e-05
+    }
+  ],
+  "configurations": [
+    {
+      "name": "hpx_4x10",
+      "backend": "flecsi_hpx",
+      "localities": 4,
+      "threads": 10,
+      "command": [
+        "$HPX_LAUNCHER",
+        "-n",
+        "{localities}",
+        "$POISSON_HPX_EXE",
+        "--backend-args=--hpx:threads={threads}"
+      ]
+    },
+    {
+      "name": "hpx_8x5",
+      "backend": "flecsi_hpx",
+      "localities": 8,
+      "threads": 5,
+      "command": [
+        "$HPX_LAUNCHER",
+        "-n",
+        "{localities}",
+        "$POISSON_HPX_EXE",
+        "--backend-args=--hpx:threads={threads}"
+      ]
+    },
+    {
+      "name": "hpx_20x2",
+      "backend": "flecsi_hpx",
+      "localities": 20,
+      "threads": 2,
+      "command": [
+        "$HPX_LAUNCHER",
+        "-n",
+        "{localities}",
+        "$POISSON_HPX_EXE",
+        "--backend-args=--hpx:threads={threads}"
+      ]
+    },
+    {
+      "name": "hpx_40x1",
+      "backend": "flecsi_hpx",
+      "localities": 40,
+      "threads": 1,
+      "command": [
+        "$HPX_LAUNCHER",
+        "-n",
+        "{localities}",
+        "$POISSON_HPX_EXE",
+        "--backend-args=--hpx:threads={threads}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+data_origin,case,configuration,backend,localities,threads,runs,passed,failed,median_seconds,mean_seconds,stdev_seconds,max_residual,max_abs_error
+SYNTHETIC_FIXTURE,example_grid,hpx_20x2,flecsi_hpx,20,2,1,1,0,3.45,3.45,,9.82e-09,1e-08
+SYNTHETIC_FIXTURE,example_grid,hpx_40x1,flecsi_hpx,40,1,1,1,0,3.65,3.65,,9.82e-09,1e-08
+SYNTHETIC_FIXTURE,example_grid,hpx_4x10,flecsi_hpx,4,10,1,1,0,3.55,3.55,,9.83e-09,1e-08
+SYNTHETIC_FIXTURE,example_grid,hpx_8x5,flecsi_hpx,8,5,1,1,0,3.35,3.35,,9.82e-09,1e-08

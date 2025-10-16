@@ -1,0 +1,11 @@
+test_duplicate (test_tooling.Tooling.test_duplicate) ... ok
+test_invalid (test_tooling.Tooling.test_invalid) ... ok
+test_missing (test_tooling.Tooling.test_missing) ... ok
+test_regex (test_tooling.Tooling.test_regex) ... ok
+test_summary (test_tooling.Tooling.test_summary) ... ok
+test_valid (test_tooling.Tooling.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

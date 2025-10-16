@@ -1,0 +1,58 @@
+{
+  "data_origin": "MEASURED_SERIAL_REFERENCE",
+  "metadata": {
+    "solver": "independent 2-D discrete manufactured-solution Jacobi reference",
+    "timing": "completed synchronous solve, seconds"
+  },
+  "repetitions": 3,
+  "timeout_seconds": 60,
+  "cases": [
+    {
+      "name": "grid32",
+      "params": {
+        "nx": 32,
+        "ny": 32,
+        "tol": 1e-08
+      },
+      "args": [
+        "--nx",
+        "{nx}",
+        "--ny",
+        "{ny}",
+        "--tolerance",
+        "{tol}"
+      ],
+      "max_relative_residual": 1e-08,
+      "max_abs_error": 1e-07
+    },
+    {
+      "name": "grid48",
+      "params": {
+        "nx": 48,
+        "ny": 48,
+        "tol": 1e-08
+      },
+      "args": [
+        "--nx",
+        "{nx}",
+        "--ny",
+        "{ny}",
+        "--tolerance",
+        "{tol}"
+      ],
+      "max_relative_residual": 1e-08,
+      "max_abs_error": 1e-07
+    }
+  ],
+  "configurations": [
+    {
+      "name": "serial_reference",
+      "backend": "serial_reference",
+      "localities": 1,
+      "threads": 1,
+      "command": [
+        "{root}/reference/poisson_serial_reference"
+      ]
+    }
+  ]
+}
