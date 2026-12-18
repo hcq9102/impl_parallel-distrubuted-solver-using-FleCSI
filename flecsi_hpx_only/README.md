@@ -1,7 +1,5 @@
 # Performance Analysis of the HPX Backend of FleCSI
 
-**Project period:** February 2024 – May 2025
-
 Build, validate, benchmark and maintain the FleCSI HPX execution backend using a distributed Poisson solver. The project covers dependency management, task performance, runtime stability, correctness checks, benchmark automation and technical handoff.
 
 ## Project structure
